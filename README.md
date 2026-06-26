@@ -39,3 +39,6 @@ To choose a backup folder:
 ```bash
 python3 apply_pgr_240fps.py --game-dir "/path/to/Punishing Gray Raven" --backup-dir ./backups --apply
 ```
+
+## Demo
+https://www.youtube.com/watch?v=LvfdUIL_M8s

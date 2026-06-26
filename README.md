@@ -39,9 +39,3 @@ To choose a backup folder:
 ```bash
 python3 apply_pgr_240fps.py --game-dir "/path/to/Punishing Gray Raven" --backup-dir ./backups --apply
 ```
-
-## Notes
-
-- This does not modify `PGR.exe`.
-- This does not patch gameplay logic, rewards, auth, networking, or SDK behavior.
-- Reapply after game updates if the document matrix bundle changes.

@@ -1,6 +1,6 @@
 # PGR 240 FPS Patch Script
 
-Standalone script for applying a local 240 FPS Lua hook to Punishing: Gray Raven.
+Standalone script for applying a local 240 FPS or unlocked Lua hook to Punishing: Gray Raven.
 
 ## What It Does
 
